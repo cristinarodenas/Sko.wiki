@@ -12,3 +12,11 @@ In the following pages you will find:
 
 
 **Now, take a look of the final prototype:**
+
+![](https://github.com/cristinarodenas/Sko/blob/master/IMG-20181208-WA0001.jpg)
+
+![](https://github.com/cristinarodenas/Sko/blob/master/IMG-20181208-WA0002.jpg)
+
+![](https://github.com/cristinarodenas/Sko/blob/master/IMG-20181208-WA0004.jpg)
+
+![](https://github.com/cristinarodenas/Sko/blob/master/IMG-20181208-WA0010.jpg)
